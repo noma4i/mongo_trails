@@ -28,6 +28,8 @@ Gem::Specification.new do |s|
   s.executables   = s.files.grep(%r{^exe/}) { |f| File.basename(f) }
   s.require_paths = ['lib']
 
+  # CVE-2026-135226: Extended JSON type confusion fixed in bson 5.2.1
+  s.add_dependency 'bson', '>= 5.2.1', '< 6'
   s.add_dependency 'mongoid', '>= 7', '< 10'
   s.add_dependency 'ostruct'
   s.add_dependency 'paper_trail', '>= 16', '< 18'
