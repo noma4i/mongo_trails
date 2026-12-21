@@ -1,7 +1,8 @@
 PATH
   remote: ..
   specs:
-    mongo_trails (17.1.1)
+    mongo_trails (17.1.2)
+      bson (>= 5.2.1, < 6)
       mongoid (>= 7, < 10)
       ostruct
       paper_trail (>= 16, < 18)
@@ -39,7 +40,10 @@ GEM
     ast (2.4.3)
     base64 (0.3.0)
     bigdecimal (4.1.3)
-    bson (5.2.0)
+    bson (5.2.1)
+      base64
+      bigdecimal
+      ostruct
     concurrent-ruby (1.3.8)
     connection_pool (3.0.2)
     drb (2.2.3)
